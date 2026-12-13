@@ -18,4 +18,4 @@ Tải `index.html` về và mở bằng trình duyệt.
 
 ## Xem trên mạng (GitHub Pages)
 
-Settings, Pages, Source: Deploy from a branch, chọn nhánh `main` và thư mục `/ (root)`. Sau vài phút trang có tại `https://<tên-github>.github.io/<tên-repo>/`.
+Settings, Pages, Source: Deploy from a branch, chọn nhánh `main` và thư mục `/ (root)`. Sau vài phút trang có tại `(https://vinh2077.github.io/Cpp-for-Automation/)`.
